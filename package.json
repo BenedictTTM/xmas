@@ -1,0 +1,39 @@
+{
+  "name": "ai-christmas-terminal",
+  "version": "1.0.0",
+  "description": "A cinematic AI-driven terminal experience that wishes you Merry Christmas",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "hello": "tsc && node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "christmas",
+    "terminal",
+    "cli",
+    "animation",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "clear": "^0.1.0",
+    "cli-spinners": "^3.0.0",
+    "figlet": "^1.7.0",
+    "gradient-string": "^2.0.2",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/clear": "^0.1.4",
+    "@types/figlet": "^1.5.8",
+    "@types/gradient-string": "^1.1.6",
+    "@types/node": "^20.10.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
